@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>❤️ Caça ao Tesouro ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="treasure-body">
+
+    <!-- TELA INICIAL -->
+
+    <section class="screen active" id="inicio">
+
+        <div class="scroll">
+
+            <div class="heart">❤️</div>
+
+            <h1>Caça ao Tesouro de Dia dos Namorados</h1>
+
+            <p>Feliz Dia dos Namorados, meu amor ❤️</p>
+
+            <p>Hoje você não vai receber seus presentes da forma tradicional.</p>
+
+            <p>Preparei uma pequena aventura.</p>
+
+            <p>Cada pista revelará um tesouro especial.</p>
+
+            <p>E no final, uma última surpresa estará esperando por você.</p>
+
+            <button class="btn" onclick="nextScreen('touca')">
+                COMEÇAR A AVENTURA
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- TOUCA -->
+
+    <section class="screen" id="touca">
+
+        <div class="scroll">
+
+            <h2>PISTA - 1</h2>
+
+            <div class="pergaminho">
+
+                <p>
+                    Sua primeira missão é simples:
+                </p>
+
+                <p>
+                    Procure onde a água faz parte da rotina e onde a beleza da mulher que eu amo aparece refletida.
+                </p>
+
+                <p>
+                    Um pequeno tesouro espera por você.
+                </p>
+
+                <p>
+                    Ele será seu companheiro nos dias mais frios.
+                </p>
+
+            </div>
+
+            <button class="btn" onclick="nextScreen('touca_sucesso')">
+                ENCONTREI O TESOURO
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- SUCESSO TOUCA -->
+
+    <section class="screen" id="touca_sucesso">
+
+        <div class="scroll">
+
+            <h2>🎉 Parabéns, aventureira!</h2>
+
+            <p>Você encontrou o primeiro tesouro.</p>
+
+            <p>Algo para aquecer sua cabeça nos dias frios.</p>
+
+            <p>Mas a jornada ainda não terminou...</p>
+
+            <button class="btn" onclick="nextScreen('jaqueta')">
+                CONTINUAR
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- JAQUETA -->
+
+    <section class="screen" id="jaqueta">
+
+        <div class="scroll">
+
+            <h2>PISTA - 2</h2>
+
+            <div class="pergaminho">
+
+                <p>
+                    Quando o frio chega, existe um lugar onde descansam os trajes que nos aquecem.
+                </p>
+
+                <p>
+                    É lá que o próximo tesouro espera por você.
+                </p>
+
+                <p>
+                    Desta vez algo maior está escondido, pronto para aquecer seus dias de inverno.
+                </p>
+
+                <p>
+                    Boa sorte, minha vida.
+                </p>
+
+                <p>
+                    E lembre-se:
+                    o melhor presente de todos é poder compartilhar a vida com você. ❤️
+                </p>
+
+            </div>
+
+            <button class="btn" onclick="nextScreen('jaqueta_sucesso')">
+                ENCONTREI O TESOURO
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- SUCESSO JAQUETA -->
+
+    <section class="screen" id="jaqueta_sucesso">
+
+        <div class="scroll">
+
+            <h2>❤️ Você conseguiu!</h2>
+
+            <p>
+                Agora você já encontrou algo para aquecer sua cabeça e algo para aquecer seu corpo.
+            </p>
+
+            <p>
+                Mas ainda falta um último presente...
+            </p>
+
+            <button class="btn" onclick="nextScreen('steam')">
+                CONTINUAR
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- STEAM -->
+
+    <section class="screen" id="steam">
+
+        <div class="scroll">
+
+            <h2>PISTA - 3</h2>
+
+            <div class="pergaminho">
+
+                <p>
+                    Você conseguiu, meu amor. ❤️
+                </p>
+
+                <p>
+                    Agora você já encontrou algo para aquecer sua cabeça e algo para aquecer seu corpo.
+                </p>
+
+                <p>
+                    Mas faltava um último presente:
+                    algo para aquecer seus momentos de diversão.
+                </p>
+
+                <p>
+                    A sua recompensa final não está em uma caixa nem escondida em um cômodo da casa.
+                </p>
+
+                <p>
+                    Ela está esperando por você em um mundo de aventuras, desafios e histórias.
+                </p>
+
+                <p>
+                    Feliz Dia dos Namorados! 🎮❤️
+                </p>
+
+            </div>
+
+            <button class="btn" onclick="nextScreen('qr')">
+                DESCOBRIR TESOURO FINAL
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- QR CODE -->
+
+    <section class="screen" id="qr">
+
+        <div class="scroll">
+
+            <h2>❤️ ÚLTIMA MISSÃO ❤️</h2>
+
+            <p>
+                Você chegou ao fim da caça ao tesouro.
+            </p>
+
+            <p>
+                Mas existe uma última surpresa esperando por você.
+            </p>
+
+            <p>
+                Escaneie o QR Code abaixo.
+            </p>
+
+            <img src="qrcode.png" class="qr" alt="QR Code">
+
+        </div>
+    </section>
+
+    <script src="script.js" defer></script>
+</body>
+
+</html>
